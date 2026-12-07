@@ -58,6 +58,11 @@ DirectoryIndex index.php
   RewriteRule ^demo/?$  /walkthrough     [R=301,L]
   RewriteRule ^try/?$   /cart-review     [R=301,L]
 
+  # The AOV guide now lives on thebrix.io. These two older copies on this
+  # site compete with it for the same searches, so they point there.
+  RewriteRule ^blog/increase-average-order-value-shopify/?$ https://thebrix.io/blog/increase-average-order-value-shopify [R=301,L]
+  RewriteRule ^blog/how-to-increase-average-order-value-in-shopify/?$ https://thebrix.io/blog/increase-average-order-value-shopify [R=301,L]
+
   # ----- 2. things that must be served as they are -----
 
   # sitemap.xml is generated from the database.
