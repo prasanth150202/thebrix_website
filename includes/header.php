@@ -146,12 +146,12 @@ $nav_caret = '<svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="cur
   })(window,document,'script','dataLayer','GTM-M27VLZJ4');</script>
   <!-- End Google Tag Manager -->
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-23RTZ99F2K"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P6THERY0ZD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-23RTZ99F2K');
+    gtag('config', 'G-P6THERY0ZD');
   </script>
   <script defer src="/js/utm.js?v=<?= ASSET_UTM_VER ?>"></script>
   <!-- Microsoft Clarity -->

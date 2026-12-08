@@ -837,7 +837,7 @@ document.getElementById('newsForm')?.addEventListener('submit', async e => {
     ok?.classList.add('show');
 
     if (typeof window.gtag === 'function') {
-      window.gtag('event', 'newsletter_signup', { send_to: 'G-23RTZ99F2K' });
+      window.gtag('event', 'newsletter_signup', { send_to: 'G-P6THERY0ZD' });
     }
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'newsletter_signup' });

@@ -8,8 +8,8 @@
 <meta name="description" content="Book a free Brix demo and see how AI cart upsells, rewards, coupons and bundles can raise your Shopify average order value.">
 <link rel="canonical" href="https://thebrix.io/digital/">
 <!-- Google tag (gtag.js): same GA4 property as the main site -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-23RTZ99F2K"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-23RTZ99F2K');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P6THERY0ZD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P6THERY0ZD');</script>
 
 <link
   rel="icon"
