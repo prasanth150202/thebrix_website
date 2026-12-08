@@ -12,7 +12,7 @@
      claims the ID first and the inline gtag('config') registers no destination.
      Bare gtag('event') calls then have nowhere to route and are silently
      dropped, so every event has to name its destination explicitly */
-  const MEASUREMENT_ID = 'G-23RTZ99F2K';
+  const MEASUREMENT_ID = 'G-P6THERY0ZD';
 
   /* Mirrors the params hardcoded into every CTA in the HTML. utm_id stays
      constant on every outgoing link so Shopify can always filter website
