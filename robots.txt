@@ -6,4 +6,4 @@ Disallow: /cdn-cgi/
 Disallow: /memo
 Disallow: /newsletter-subscribe.php
 
-Sitemap: https://thebrix.io/sitemap.xml
+Sitemap: https://convert.thebrix.io/sitemap.xml

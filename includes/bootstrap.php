@@ -61,7 +61,7 @@ define('ASSET_HERO_AI_VER', '5');
  */
 define('BRIX_CHAT_ENABLED', 'partial');
 
-define('SITE_URL', 'https://thebrix.io');
+define('SITE_URL', 'https://convert.thebrix.io');
 // The bare listing URL, with no UTM tags — this is the stable identity
 // to cite in JSON-LD (sameAs, etc.); SHOPIFY_APP_URL below is the one
 // on-page links and CTAs use, so click attribution keeps working.
