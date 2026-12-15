@@ -17,6 +17,7 @@
 - [Product bundles vs cart upsells](https://convert.thebrix.io/blog/product-bundles-vs-cart-upsells)
 - [Cart upsell examples](https://convert.thebrix.io/blog/cart-upsell-examples)
 - [Average order value calculator](https://convert.thebrix.io/aov-calculator)
+- [Upsell take rate calculator](https://convert.thebrix.io/take-rate-calculator)
 
 ## Pricing (monthly, by order volume; every plan includes every feature)
 - Free: up to 50 orders, with a "Powered by BRIX" watermark

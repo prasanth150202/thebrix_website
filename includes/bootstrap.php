@@ -29,6 +29,8 @@ define('ASSET_WALKTHROUGH_VER', '2');
 define('ASSET_CALC_VER', '1');
 // The live calculator on /aov-calculator carries its own.
 define('ASSET_AOVCALC_VER', '1');
+// The take rate calculator on /take-rate-calculator carries its own.
+define('ASSET_TAKERATE_VER', '1');
 // The step-by-step calculator wizard on /book-a-demo carries its own.
 define('ASSET_WIZARD_VER', '1');
 // The hero prompt-to-cart demo on /book-a-demo carries its own.
