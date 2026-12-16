@@ -75,7 +75,7 @@ require BRIX_INCLUDES . '/header.php';
   <div class="container">
     <p class="eyebrow reveal">Free AOV calculator</p>
     <h1 class="reveal" style="--d:.06s">What is your cart <em>leaving on the table?</em></h1>
-    <p class="hero-sub reveal" style="--d:.12s">Enter your average order value and your monthly revenue. The calculator shows the extra revenue a smarter cart could add every month, from the shoppers you already have.</p>
+    <p class="hero-sub reveal" style="--d:.12s">Enter your average order value and your monthly revenue. The calculator shows the extra revenue a smarter cart could add every month, from the shoppers you already have. Running an offer already? Check it with the <a href="/take-rate-calculator"><u>upsell take rate calculator</u></a>.</p>
   </div>
 </section>
 
