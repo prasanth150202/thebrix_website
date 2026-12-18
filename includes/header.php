@@ -198,15 +198,21 @@ $nav_caret = '<svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="cur
         '@context'    => 'https://schema.org',
         '@type'       => 'Organization',
         '@id'         => SITE_URL . '/#organization',
-        'name'        => 'Brix',
+        'name'        => 'BRIX Convert',
+        // Convert is one BRIX app, not a separate company: point at the parent.
+        'parentOrganization' => [
+            '@type' => 'Organization',
+            '@id'   => 'https://thebrix.io/#organization',
+            'name'  => 'BRIX',
+            'url'   => 'https://thebrix.io/',
+        ],
         'url'         => SITE_URL . '/',
         'logo'        => SITE_URL . '/assets/brix-logo-dark.png',
         'description' => 'Brix is an AI-powered cart upsell, cross-sell, and average order value (AOV) optimization app for Shopify merchants.',
         'sameAs'      => [
             SHOPIFY_APP_STORE_URL,
             'https://x.com/app_thebrix',
-            'https://www.linkedin.com/company/the-brix-io',
-            'https://www.youtube.com/@TheBrixApp',
+            'https://www.linkedin.com/company/brix-convert/',
             'https://www.instagram.com/thebrix.io/',
         ],
     ]) ?>

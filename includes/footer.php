@@ -64,7 +64,7 @@ if ($page_chrome !== 'minimal' && $footer_col3 === 'tutorials') {
       <a class="logo logo-light" href="/">
         <img class="logo-img" src="/assets/brix-logo-light.png" alt="Brix" width="2304" height="666">
       </a>
-      <p>Bigger orders for Shopify stores, on autopilot.</p>
+      <p>Bigger orders for Shopify stores, on autopilot. A <a href="https://thebrix.io/">BRIX</a> app.</p>
       <a class="footer-shopify" href="<?= e(SHOPIFY_APP_URL) ?>" target="_blank" rel="noopener" aria-label="View Brix on the Shopify App Store">
         <img class="footer-shopify-badge" src="/assets/badge-shopify-app-store-dark.svg" alt="Available on the Shopify App Store" width="196" height="52">
       </a>
